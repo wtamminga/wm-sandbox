@@ -182,6 +182,8 @@ At the start of every session, read LESSONS_LEARNED.md before doing anything els
 
 If the sandbox repo doesn't have a LESSONS_LEARNED.md yet, create it with a header comment and the first entry being the date the log was started.
 
+**End of session:** Before ending any session, commit and push any changes to LESSONS_LEARNED.md to GitHub. Use a clear commit message like: *Update LESSONS_LEARNED.md — [short description of what was added].* Do not let session changes to this file disappear without being pushed.
+
 ---
 
 ## Project-Level Overrides
